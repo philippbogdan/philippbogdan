@@ -1,7 +1,5 @@
 # Philipp Bogdan
 
-I point agents at open scientific problems and judge what comes back. Most of it does not survive my review.
-
 - [torux](https://github.com/philippbogdan/torux): a stellarator's coils in, its vacuum flux surface out, at max |B·n|/|B| of 10⁻¹⁵ in a median 4.2 s. A Proxima Fusion scientist [wrote](https://github.com/philippbogdan/torux/issues/1) that it "verifies vacuum surfaces at 1e-15 in about a minute, which none of our field-line or Boozer-surface routes come close to".
 - [Milton's fourteen problems](https://github.com/philippbogdan/milton-composites): nine of [Graeme Milton's fourteen open problems](https://arxiv.org/abs/2008.03394) on composite materials answered and two more in part, in five papers, with a Lean 4 proof of one statement for each problem. Cao and Chen were first on three of the nine. One of the answers: a material that squeezes freely yet twists almost as stiffly as the solid it is made of.
 - [Zero-bulk metamaterials](https://github.com/philippbogdan/zero-bulk-metamaterials): sixteen designs of such a material, at up to 99.5% of the shear stiffness that physics allows.
